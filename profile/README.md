@@ -6,7 +6,7 @@
 
 [Website](https://peebify.net/) · [Discord](https://discord.gg/Q7khaKvurV)
 
-<img width="960" height="534" alt="image" src="https://github.com/user-attachments/assets/1fa95629-86ee-4ff2-866c-b024b2980115" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/1bb1601d-38e8-4a58-b191-35adcdd57a9c" />
 
 </div>
 
