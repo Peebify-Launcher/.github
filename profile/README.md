@@ -4,7 +4,7 @@
 
 **We build tools for people who play gacha games**
 
-[Website](https://peebify.net/) · [Discord](https://discord.gg/Q7khaKvurV)
+[Website](https://peebify.net/) · [Status](https://status.peebify.net/) · [Discord](https://discord.gg/Q7khaKvurV)
 
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/1bb1601d-38e8-4a58-b191-35adcdd57a9c" />
 
