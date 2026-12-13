@@ -17,5 +17,6 @@ Peebify is a small team of players who got tired of using a separate launcher fo
 ### Tools
 - **Peebify Launcher:** One place to install, update and repair your games, with mods, wallpapers, news and playtime tracking built in.
 - **Peebify website:** Host a place to download the launcher, also provides services for it.
+- **Peebify Status** A simple page that shows the current status of service's by the Peebify Team.
 ### Thanks
 To everyone who contributes, tests and shares ideas, and to the [XXMI](https://github.com/SpectrumQT/XXMI-Launcher) project that powers the launcher's mod support.
